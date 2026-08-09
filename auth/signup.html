@@ -1,0 +1,58 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieCarlos - Sign Up</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script type="module" src="signup.js defer"></script>
+  </head>
+  <body class="bg-cyan-950 min-h-screen text-white">
+
+    <header class="border-b-2 border-amber-900 flex justify-between text-sm xl:text-xl py-4 px-6 xl:px-24 text-amber-50 items-center">
+      <a href="../index.html" class="text-amber-400 font-medium">MovieCarlos</a>
+      <nav class="flex gap-3 items-center xl:gap-6">
+        <ul class="flex gap-2 justify-between xl:gap-6 items-center">
+          <li><a href="../index.html" class="hover:text-amber-400">All Films</a></li>
+        </ul>
+        
+        <a href="login.html" class="text-black px-4 py-1.5 bg-amber-400 rounded-2xl font-semibold cursor-pointer inline-block text-center">
+          LOGIN
+        </a>
+      </nav>
+    </header>
+
+    <main class="flex flex-col items-center justify-center mt-20 px-4">
+      <h2 class="text-amber-400 font-bold text-2xl mb-6 tracking-wide">MovieCarlos</h2>
+      
+      <form id="signup-form" class="w-full max-w-sm flex flex-col gap-4">
+        <div>
+          <label class="block text-xs text-gray-400 mb-1">Email</label>
+          <input type="email" id="signup-email" required class="w-full bg-transparent border-b border-gray-500 py-1 px-2 text-white focus:outline-none focus:border-amber-400">
+          <p id="email-exists-error" class="text-red-500 text-xs mt-1 hidden">User already exists!</p>
+        </div>
+
+        <div>
+          <label class="block text-xs text-gray-400 mb-1">Password</label>
+          <input type="password" id="signup-password" required class="w-full bg-transparent border-b border-gray-500 py-1 px-2 text-white focus:outline-none focus:border-amber-400">
+        </div>
+
+        <div>
+          <label class="block text-xs text-gray-400 mb-1">Confirm Password</label>
+          <input type="password" id="signup-confirm-password" required class="w-full bg-transparent border-b border-gray-500 py-1 px-2 text-white focus:outline-none focus:border-amber-400">
+          <p id="pass-mismatch-error" class="text-red-500 text-xs mt-1 hidden">Password tidak cocok!</p>
+        </div>
+
+        <button type="submit" class="mt-4 bg-amber-400 text-black font-bold py-2 rounded-full hover:bg-amber-500 transition tracking-wider cursor-pointer">
+          SIGNUP
+        </button>
+      </form>
+
+      <a href="login.html" class="text-xs text-amber-400 mt-6 hover:underline">
+        REGISTERED USER? LOGIN HERE
+      </a>
+    </main>
+
+    <script type="module" src="signup.js"></script>
+  </body>
+  </html>
