@@ -24,7 +24,8 @@ const fetchData = async () => {
       description: description,
       poster: poster,
       genreId: genreId,
-      vote: item.vote_average
+      vote: item.vote_average,
+      id: item.id
     }
   })
   return result
@@ -53,7 +54,8 @@ const fetchGenre = async () => {
       poster: movie.poster,
       genreId: movie.genreId,
       genre: genre,
-      vote: movie.vote
+      vote: movie.vote,
+      id: movie.id
     }
   })
   return result
@@ -120,13 +122,14 @@ const renderCards = (moviesList) => {
     const buttonGroup = document.createElement('div')
     buttonGroup.className = "flex flex-wrap items-center gap-3 mt-2"
 
-    const detailsButton = document.createElement('button')
+    const detailsButton = document.createElement('a')
     detailsButton.textContent = "VIEW DETAILS"
-    detailsButton.className = "bg-white text-black text-xs font-bold px-5 py-2.5 rounded-full hover:bg-gray-200 transition uppercase tracking-wider"
+    detailsButton.className = "bg-white text-black text-xs font-bold px-5 py-2.5 rounded-full hover:bg-gray-200 transition uppercase tracking-wider cursor-pointer"
+    detailsButton.setAttribute("href", `./details/details.html?id=${moviesList[i].id}`)
 
-    const watchlistButton = document.createElement('button')
+    const watchlistButton = document.createElement('a')
     watchlistButton.textContent = "ADD TO WATCHLIST"
-    watchlistButton.className = "bg-transparent border border-white text-white text-xs font-bold px-5 py-2.5 rounded-full hover:bg-white/10 transition uppercase tracking-wider"
+    watchlistButton.className = "bg-transparent border border-white text-white text-xs font-bold px-5 py-2.5 rounded-full hover:bg-white/10 transition uppercase tracking-wider cursor-pointer"
 
     buttonGroup.append(detailsButton, watchlistButton)
     contentInfo.append(title, genre, rateContainer, description, buttonGroup)
