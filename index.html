@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script type="module" src="index.js" defer></script>
+  <script src= "navbar.js" defer></script>
+</head>
+<body class="bg-cyan-950 mb-24">
+  <header class="border-b-2 border-amber-900 flex justify-between text-sm xl:text-xl py-4 px-6 xl:px-24 text-amber-50 items-center">
+    <a href="index.html" class="text-amber-400 font-medium">MovieCarlos</a>
+    <nav class="flex gap-3 items-center xl:gap-6">
+      <ul class="flex gap-2 justify-between xl:gap-6 items-center">
+        <li><a href="index.html" class="hover:text-amber-400">All Films</a></li>
+        <li><a href="#" class="hover:text-amber-400">My Watchlists</a></li>
+      </ul>
+      
+      <div id="nav-auth">
+        <button id="auth-btn" class="text-black px-4 py-1.5 bg-amber-400 rounded-2xl font-semibold cursor-pointer hover:bg-amber-500 transition">
+          LOGIN
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="px-10 mt-8 xl:px-60">
+    <h2 class="text-amber-50 font-medium text-2xl mb-4">All Films</h2>
+    <div class="flex gap-2 mb-4">
+      <!--Nanti refactor pake DOM-->
+      <select id="genreSelect" class="bg-transparent text-white text-xs font-semibold tracking-wider uppercase px-2 py-2 rounded-full border border-gray-600 focus:outline-none cursor-pointer relative">
+        <option value="" class="bg-gray-900">GENRE</option>
+
+      </select>
+
+      <button class="bg-transparent text-white text-xs font-semibold tracking-wider uppercase px-4 py-2 rounded-full border border-gray-600 hover:border-gray-400 transition flex items-center gap-2">
+        <span>SORT BY IMDB</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="movie-container w-full px-4 md:px-8 gap-4 flex flex-col">
+    
+    </div>
+  </main>
+</body>
+</html>
