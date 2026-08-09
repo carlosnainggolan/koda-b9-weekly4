@@ -90,7 +90,7 @@ const renderCards = (moviesList) => {
 
     const title = document.createElement('h2')
     title.textContent = moviesList[i].title
-    title.className = "text-2xl font-bold tracking-wide"
+    title.className = "text-lg md:text-2xl font-bold tracking-wide"
 
     const genre = document.createElement('ul')
     genre.className = "flex flex-wrap gap-2 list-none p-0 my-1"
