@@ -42,7 +42,7 @@ const fetchGenre = async () => {
   const genreDataHashMap = new Map ()
   genreData.genres.forEach(genre => {
     genreDataHashMap.set(genre.id, genre.name)
-  });
+  })
 
   const result = allData.map((movie) => {
     const genre = movie.genreId.map((id) => {
@@ -117,7 +117,7 @@ const renderCards = (moviesList) => {
 
     const description = document.createElement('p')
     description.textContent = moviesList[i].description
-    description.className = "text-gray-400 text-sm line-clamp-2 md:line-clamp-3 xl:line-clamp-4 w-full" // Fix 'mf:' jadi 'md:'
+    description.className = "text-gray-400 text-sm line-clamp-2 md:line-clamp-3 xl:line-clamp-4 w-full"
 
     const buttonGroup = document.createElement('div')
     buttonGroup.className = "flex flex-wrap items-center gap-3 mt-2"
