@@ -78,7 +78,7 @@ const renderCards = (moviesList) => {
   }
 
   for (let i = 0; i < moviesList.length; i++) {
-    const card = document.createElement('div')
+    const card = document.createElement('article')
     card.className = "flex flex-col md:flex-row gap-6 bg-cyan-950 text-white p-4 md:p-8 rounded-xl items-center md:items-stretch border border-white my-4 shadow-2xl shadow-black"
 
     const poster = document.createElement('img')
