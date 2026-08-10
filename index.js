@@ -83,10 +83,10 @@ const renderCards = (moviesList) => {
 
     const poster = document.createElement('img')
     poster.setAttribute("src", `${moviesList[i].poster}`)
-    poster.className = "w-60 md:w-40 h-auto md:h-60 object-cover rounded-lg flex-shrink-0" // Ditambah spasi sebelum object-cover
+    poster.className = "w-60 md:w-40 h-auto md:h-60 object-cover rounded-lg"
 
     const contentInfo = document.createElement('div')
-    contentInfo.className = "flex flex-col gap-3 md:gap-0 md:justify-between w-full flex-1 py-1"
+    contentInfo.className = "flex flex-col gap-3 md:gap-0 md:justify-between w-full py-1"
 
     const title = document.createElement('h2')
     title.textContent = moviesList[i].title

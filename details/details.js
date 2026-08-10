@@ -110,7 +110,7 @@ const renderData = async () => {
   ratingContainer.append(imdbBadge, ratingVal)
 
   const description = document.createElement('p')
-  description.className = "text-gray-400 text-sm leading-relaxed w-full"
+  description.className = "text-gray-400 text-sm w-full"
   description.textContent = data.description
 
   const metaContainer = document.createElement('div')
